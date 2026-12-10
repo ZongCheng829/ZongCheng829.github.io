@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic homepage of a computer science undergraduate studying mirror detection and segmentation in images and videos.">
+  <title>Cheng Zong | Academic Homepage</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f6f8f8;
+      --ink: #18292e;
+      --text: #384c53;
+      --accent: #235660;
+      --rule: #c7d3d6;
+      --panel: #e8eff0;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 1rem/1.65 var(--sans);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.22em;
+    }
+
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    .container {
+      width: min(100% - 3rem, 64rem);
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      z-index: 1;
+      top: 0.75rem;
+      left: 0.75rem;
+      padding: 0.5rem 0.75rem;
+      background: var(--page);
+      transform: translateY(-200%);
+    }
+
+    .skip-link:focus { transform: translateY(0); }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.15rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .site-name {
+      color: var(--ink);
+      font: 1.15rem/1.3 var(--serif);
+      text-decoration: none;
+    }
+
+    .site-header nav { display: flex; gap: clamp(1rem, 3vw, 2rem); }
+
+    .site-header nav a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .site-header a:hover { text-decoration: underline; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(15rem, 19rem);
+      align-items: end;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      padding-block: clamp(3rem, 8vw, 6rem) clamp(2.75rem, 6vw, 4.5rem);
+    }
+
+    h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; }
+
+    h1 {
+      font-size: clamp(2.75rem, 7.5vw, 5.5rem);
+      line-height: 1.05;
+      letter-spacing: -0.055em;
+      overflow-wrap: anywhere;
+    }
+
+    .role {
+      margin: 1.1rem 0 0.15rem;
+      font-size: 1.075rem;
+      font-weight: 600;
+    }
+
+    .affiliation { margin: 0; }
+
+    .bio {
+      max-width: 54ch;
+      margin: 1.4rem 0 0;
+      color: var(--text);
+    }
+
+    .contact {
+      padding: 1.35rem 1.5rem;
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--accent);
+    }
+
+    .contact h2 { font-size: 1.5rem; line-height: 1.2; }
+    .contact dl { margin: 1rem 0 0; }
+    .contact dt { font-size: 0.82rem; font-weight: 650; color: var(--text); }
+    .contact dd { margin: 0.1rem 0 0; overflow-wrap: anywhere; }
+    .contact dd + dt { margin-top: 0.8rem; }
+
+    .research {
+      padding-block: 2.25rem 4rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    .research h2 { font-size: clamp(1.85rem, 4vw, 2.45rem); line-height: 1.2; }
+
+    .research-topics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(1.5rem, 5vw, 4rem);
+      margin-top: 1.6rem;
+    }
+
+    .research-topics article { padding-top: 1rem; border-top: 1px solid var(--rule); }
+    .research-topics h3 { font-size: 1.35rem; line-height: 1.25; }
+    .research-topics p { max-width: 47ch; margin: 0.6rem 0 0; color: var(--text); }
+    #contact, #research { scroll-margin-top: 1rem; }
+
+    @media (max-width: 42rem) {
+      .container { width: calc(100% - 2.5rem); }
+      .intro, .research-topics { grid-template-columns: minmax(0, 1fr); }
+      .contact { padding: 1.15rem 1.25rem; }
+      .research { padding-block: 1.75rem 3rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header container">
+    <a class="site-name" href="#top">Cheng Zong</a>
+    <nav aria-label="Primary">
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container" id="main">
+    <div class="intro">
+      <section aria-labelledby="profile-name">
+        <h1 id="profile-name">Cheng Zong</h1>
+        <p class="role">Third-year undergraduate in Computer Science</p>
+        <p class="affiliation">
+          <a href="https://arro.cityu-dg.edu.cn/2025/07/29/bachelor-of-science-in-computer-science/">City University of Hong Kong (Dongguan)</a>
+        </p>
+        <p class="bio">
+          My research interests lie in computer vision, particularly mirror detection and
+          segmentation in images and videos. I am exploring these topics under the guidance
+          of <a href="https://www.cs.cityu.edu.hk/~rynson/">Prof. Rynson Lau</a>.
+        </p>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <dl>
+          <dt>Email</dt>
+          <dd><a href="mailto:72400174@cityu-dg.edu.cn">72400174@cityu-dg.edu.cn</a></dd>
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/ZongCheng829">@ZongCheng829</a></dd>
+        </dl>
+      </section>
+    </div>
+
+    <section class="research" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research interests</h2>
+      <div class="research-topics">
+        <article>
+          <h3>Mirror detection in images</h3>
+          <p>I am interested in how relationships between reflections and the surrounding scene can help identify mirror regions and delineate their boundaries.</p>
+        </article>
+        <article>
+          <h3>Mirror segmentation in video</h3>
+          <p>I am exploring how motion cues and information across frames can improve the temporal consistency of mirror segmentation.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
